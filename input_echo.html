@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Greeting</title>
+</head>
+<body>
+
+    <label for="nameInput">What is your name?</label>
+    <input type="text" id="nameInput" placeholder="Type your name here...">
+    <p id="greeting">Hello there!</p>
+
+    <script>
+        const nameInput = document.getElementById('nameInput');
+        const greeting = document.getElementById('greeting');
+        nameInput.addEventListener('input', function() {
+            // Get the current text in the box and remove extra spaces
+            const currentName = nameInput.value.trim(); 
+            if (currentName === '') {
+                greeting.textContent = 'Hello there!';
+            } else {
+                greeting.textContent = `Hello, ${currentName}!`;
+            }
+        });
+    </script>
+
+</body>
+</html>
