@@ -3,24 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Counter Example</title>
+    <title>Counter App</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .counter {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        button {
+            width: 60px;
+            height: 45px;
+            font-size: 22px;
+            margin: 10px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background-color: #007bff;
+            color: white;
+        }
+
+        button:hover:not(:disabled) {
+            background-color: #0056b3;
+        }
+
+        button:disabled {
+            background-color: gray;
+            cursor: not-allowed;
+        }
+    </style>
 </head>
 <body>
 
-    
-    <h1>Count: <span id="countDisplay">0</span></h1>
+    <div class="counter">
+        <h1>Count: <span id="countDisplay">0</span></h1>
 
-    <button id="incrementBtn">Increase Count</button>
+        <button id="decrementBtn">-</button>
+        <button id="incrementBtn">+</button>
+    </div>
 
-    <script>
-        let count = 5;
-        const display = document.getElementById('countDisplay');
-        const button = document.getElementById('incrementBtn');
-        button.addEventListener('click', function() {
-            count++; // Increase the count by 1
-            display.textContent = count; 
-        });
-    </script>
+    <script src ="onclick.js"></script> 
 
 </body>
 </html>
