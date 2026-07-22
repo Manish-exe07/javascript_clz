@@ -1,0 +1,43 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 50px;
+}
+
+.container {
+    max-width: 300px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+#strengthIndicator {
+    font-weight: bold;
+    color: red; /* Default to weak/red */
+}
+
+#toggleBtn {
+    padding: 8px 16px;
+    cursor: pointer;
+    background-color: #eee;
+    color: #000;
+    border: 1px solid #333;
+    border-radius: 4px;
+}
+{
+    strength: blue;
+
+}
+
+body.dark-mode {
+    background-color: black;
+}
+
+body.dark-mode #toggleBtn {
+    background-color: #333;
+    color: white;
+    border-color: #ccc;
+}
